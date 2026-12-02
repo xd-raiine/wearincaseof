@@ -35,7 +35,7 @@ img { max-width: 100%; }
 .mono, .stamp, h1, h2, h3, .top, .k { font-family: var(--mono); }
 
 /* draft ribbon */
-.draft { margin: 0; padding: 10px var(--pad); background: var(--hv); color: #111; font: 600 14px/1.4 var(--mono); }
+.draft { margin: 0; max-width: none; padding: 10px var(--pad); background: var(--hv); color: #111; font: 600 14px/1.4 var(--mono); }
 
 /* header */
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 18px var(--pad); border-bottom: 1px solid var(--rule); }
