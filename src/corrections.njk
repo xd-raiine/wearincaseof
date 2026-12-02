@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: Corrections
+permalink: /corrections/
+description: Every change to an In Case Of manual, logged in public.
+---
+<section class="zhead"><div class="wrap">
+  <p class="stamp">CORRECTIONS LOG</p>
+  <h1>What we changed</h1>
+  <p class="lede">Wrong information on a shirt is worse than no shirt. Every fix to a manual is logged here, with what changed and why.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Log</h2>
+  {% if corrections.length %}
+  <table class="tbl">
+    <thead><tr><th>Date</th><th>Version</th><th>Situation</th><th>What changed</th><th>Why</th></tr></thead>
+    <tbody>
+    {% for r in corrections %}
+      <tr><td>{{ r.date }}</td><td>{{ r.version }}</td><td>{{ r.situation }}</td><td>{{ r.change }}</td><td>{{ r.why }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="empty">No corrections yet. Case 01 is at v{{ cases[0].version }}.</p>
+  {% endif %}
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>How versions work</h2>
+  <div class="grid">
+    <div class="card"><h3>v1.0 → v1.1</h3><p>Wording made clearer. The steps themselves haven't changed, so older garments are still right.</p></div>
+    <div class="card"><h3>v1.x → v2.0</h3><p>A step changed because the guidance did, or because we got it wrong. Check the stamp on yours against the manual.</p></div>
+    <div class="card"><h3>Report one</h3><p>Message <a href="{{ site.instagram }}">{{ site.handle }}</a> with the line and the source you think is right.</p></div>
+  </div>
+</div></section>

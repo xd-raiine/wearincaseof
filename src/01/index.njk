@@ -1,0 +1,57 @@
+---
+layout: base.njk
+title: "Case 01: Crowds"
+description: "The Case 01 field manual: tear gas, crowd surges, getting separated, heat stroke and heavy bleeding. Free to read and print."
+showDraft: true
+---
+{% set c = cases[0] %}
+{% set phases = { B: "Before you go", D: "In the moment", A: "Once you're clear" } %}
+<section class="zhead"><div class="wrap">
+  <p class="stamp">CASE {{ c.n }} · {{ c.title | upper }} · v{{ c.version }} · FIELD MANUAL</p>
+  <h1>In case of a crowd</h1>
+  <p class="lede">{{ c.scene }} Five situations, in the order you're likely to need them. Free to read, print and pass on.</p>
+  <ul class="toc" aria-label="Situations">
+  {% for id in c.ids %}{% set s = situations | situation(id) %}<li><a href="#{{ s.id }}">{{ s.title }}</a></li>{% endfor %}
+  </ul>
+  <p class="noprint mut" style="margin-top:20px;font-size:15px">To print it as a zine, use your browser's print option. Each situation starts on its own page.</p>
+</div></section>
+
+<div class="wrap">
+{% for id in c.ids %}{% set s = situations | situation(id) %}
+<article class="sit" id="{{ s.id }}" aria-labelledby="{{ s.id }}-h">
+  <p class="num">{{ c.n }}.{{ loop.index }}</p>
+  <h2 id="{{ s.id }}-h">IN CASE OF {{ s.phrase }}</h2>
+  <p class="tags">{% if s.garment %}<span class="tag hv">Printed on the {{ s.garment | lower }}</span>{% else %}<span class="tag">Zine only</span>{% endif %}</p>
+  <p class="broadcast">{{ s.broadcast }}</p>
+  <div class="cols">
+    <div>
+      {% for g in s.steps | byPhase %}
+      <p class="phase">{{ phases[g.p] }}</p>
+      <ol class="steps">{% for st in g.steps %}
+        <li{% if site.draft and st.s == "C" %} class="chk"{% endif %}>{{ st.t | regional }}</li>{% endfor %}
+      </ol>
+      {% endfor %}
+    </div>
+    <aside class="side">
+      {% if s.writein %}
+      <div class="card" style="margin-bottom:16px">
+        <h3>Fill in before you go</h3>
+        <ul class="writein">{% for w in s.writein %}<li>{{ w }}:</li>{% endfor %}</ul>
+      </div>
+      {% endif %}
+      <div class="card">
+        {% if s.context %}<h3>Worth knowing</h3><p>{{ s.context }}</p>{% endif %}
+        <h3>Sources</h3>
+        <ul>{% for src in s.sources %}<li><a href="{{ src.url }}">{{ src.name }}</a></li>{% endfor %}</ul>
+      </div>
+    </aside>
+  </div>
+  <p class="stamp">CASE {{ c.n }} · {{ s.stampName }} · v{{ c.version }} · src: {{ s.srcShort }} · not medical advice · wearincaseof.ca/{{ c.n }}</p>
+</article>
+{% endfor %}
+</div>
+
+<section class="band" style="border-top:1px solid var(--ink)"><div class="wrap">
+  <h2>Spotted a mistake?</h2>
+  <p>Guidance changes, and we get things wrong. Message <a href="{{ site.instagram }}">{{ site.handle }}</a> with the line and the source you think is right. Every fix is logged on the <a href="/corrections/">corrections page</a> and bumps the version on the stamp.</p>
+</div></section>

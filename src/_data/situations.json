@@ -1,0 +1,113 @@
+[
+  {
+    "id": "tear-gas",
+    "title": "Tear gas",
+    "phrase": "TEAR GAS",
+    "stampName": "TEAR GAS",
+    "srcShort": "CDC",
+    "garment": "Hoodie",
+    "broadcast": "GET TO FRESH AIR. GET TO HIGH GROUND.",
+    "steps": [
+      { "t": "Leave the area. Fresh air is the fastest fix.", "p": "D", "s": "S" },
+      { "t": "Go uphill. The cloud stays low, so get above it.", "p": "D", "s": "S" },
+      { "t": "Move upwind.", "p": "D", "s": "C" },
+      { "t": "Eyes: plain water, 10 to 15 minutes.", "p": "A", "s": "S" },
+      { "t": "Contacts out. Don't put them back in, even reusable ones.", "p": "A", "s": "S" },
+      { "t": "Glasses: wash with soap and water, then wear again.", "p": "A", "s": "S" },
+      { "t": "Skin: plenty of soap and water.", "p": "A", "s": "S" },
+      { "t": "Clothes: cut them off, don't pull them over your head. Bag them twice.", "p": "A", "s": "S" },
+      { "t": "Effects usually fade 15 to 30 minutes after you're clear and cleaned off. If not, get medical care.", "p": "A", "s": "S" }
+    ],
+    "context": "Longer exposure, or exposure indoors, raises the risk of lasting eye and lung damage. People with asthma are at higher risk.",
+    "sources": [
+      { "name": "CDC: Riot Control Agents", "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html" }
+    ]
+  },
+  {
+    "id": "crowd-surge",
+    "title": "A crowd surge",
+    "phrase": "A CROWD SURGE",
+    "stampName": "CROWD SURGE",
+    "srcShort": "CDC",
+    "garment": "Tee",
+    "broadcast": "ARMS UP LIKE A BOXER. MOVE DIAGONALLY.",
+    "steps": [
+      { "t": "Hands in front of your chest, like a boxer. Keep your feet firm.", "p": "D", "s": "S" },
+      { "t": "Don't push against the crowd.", "p": "D", "s": "S" },
+      { "t": "Wait for a lull, then move diagonally toward the edge.", "p": "D", "s": "S" },
+      { "t": "Stay on your feet.", "p": "D", "s": "S" },
+      { "t": "If you fall, curl into a ball.", "p": "D", "s": "S" },
+      { "t": "Stay calm. Get up as soon as you can.", "p": "D", "s": "S" }
+    ],
+    "context": "In a crowd crush, most people who die can't breathe because of the pressure around them. The first people hurt are often pinned against walls and barriers. The same steps apply at concerts, festivals and packed transit stations.",
+    "sources": [
+      { "name": "CDC: Travel to Mass Gatherings", "url": "https://wwwnc.cdc.gov/travel/page/travel-to-mass-gatherings" }
+    ]
+  },
+  {
+    "id": "separated",
+    "title": "We get separated",
+    "phrase": "WE GET SEPARATED",
+    "stampName": "SEPARATED",
+    "srcShort": "FEMA",
+    "garment": "Tote",
+    "broadcast": "TEXT, DON'T CALL.",
+    "writein": ["MEET AT", "IF NOT THERE, THEN", "TEXT", "MY NUMBER"],
+    "steps": [
+      { "t": "Agree a meeting spot before you go: familiar, easy to find.", "p": "B", "s": "S" },
+      { "t": "Pick a backup spot in case the first is blocked.", "p": "B", "s": "S" },
+      { "t": "Everyone texts the same person, ideally out of town.", "p": "B", "s": "S" },
+      { "t": "Write key numbers down. Don't rely on a phone that might die.", "p": "B", "s": "S" },
+      { "t": "Text, don't call. Texts get through when calls don't, and send once the network frees up.", "p": "D", "s": "S" },
+      { "t": "Keep it short: “I'm OK. At ____.”", "p": "D", "s": "S" }
+    ],
+    "context": "Fill in the blanks before you leave, on paper or on the tote. A phone can die, get lost or get taken.",
+    "sources": [
+      { "name": "FEMA: Family Emergency Communication Plan", "url": "https://www.weather.gov/media/owlie/FEMA_plan_child.pdf" }
+    ]
+  },
+  {
+    "id": "heat",
+    "title": "Heat stroke",
+    "phrase": "HEAT STROKE",
+    "stampName": "HEAT STROKE",
+    "srcShort": "CDC",
+    "garment": null,
+    "broadcast": "COOL THEM DOWN. NOTHING TO DRINK.",
+    "steps": [
+      { "t": "Heat stroke signs: very high temperature, hot red skin (dry or damp), fast strong pulse, headache, dizziness, nausea, confusion, passing out.", "p": "D", "s": "S" },
+      { "t": "Heat stroke is an emergency: call for help right away [regional number].", "p": "D", "s": "S" },
+      { "t": "Move them somewhere cooler. Cool them with wet cloths or a cool bath.", "p": "D", "s": "S" },
+      { "t": "Heat stroke: give them nothing to drink.", "p": "D", "s": "S" },
+      { "t": "Heat exhaustion signs: heavy sweating, cold pale clammy skin, fast weak pulse, nausea or vomiting, cramps, tiredness, dizziness, headache, fainting.", "p": "D", "s": "S" },
+      { "t": "Heat exhaustion: move somewhere cool, loosen clothing, sip water.", "p": "A", "s": "C" }
+    ],
+    "context": "Heat exhaustion can turn into heat stroke, so treat it early.",
+    "sources": [
+      { "name": "CDC: Heat-related illness", "url": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf" },
+      { "name": "CDC: Heat illness guide", "url": "https://stacks.cdc.gov/view/cdc/70119/cdc_70119_DS1.pdf" }
+    ]
+  },
+  {
+    "id": "bleeding",
+    "title": "Heavy bleeding",
+    "phrase": "HEAVY BLEEDING",
+    "stampName": "BLEEDING",
+    "srcShort": "FEMA",
+    "garment": null,
+    "broadcast": "PRESS HARD. DON'T LET GO.",
+    "steps": [
+      { "t": "Make sure it's safe for you first.", "p": "D", "s": "S" },
+      { "t": "Find where the blood is coming from.", "p": "D", "s": "S" },
+      { "t": "Press directly on it with both hands. Push hard, even if it hurts them.", "p": "D", "s": "S" },
+      { "t": "No gauze? Use a shirt, or your bare hand.", "p": "D", "s": "S" },
+      { "t": "Keep pressing until help takes over.", "p": "D", "s": "S" }
+    ],
+    "context": "Tourniquets and wound packing need training and kit, so they're left out here. A Stop the Bleed course teaches both.",
+    "sources": [
+      { "name": "FEMA: Steps to Control Bleeding", "url": "https://www.ready.gov/training/steps_to_control_bleeding.pdf" },
+      { "name": "FEMA: Until Help Arrives", "url": "https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf" },
+      { "name": "USUHS: Stop the Bleed", "url": "https://stopthebleed.usuhs.edu/" }
+    ]
+  }
+]

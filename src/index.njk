@@ -1,0 +1,56 @@
+---
+layout: base.njk
+description: Field manuals you wear. Clothing that carries safety information for when your phone is useless.
+---
+{% set c = cases[0] %}
+<section class="hero"><div class="wrap">
+  <h1>In case of <span class="bar" role="img" aria-label="blank, filled in by each garment"></span></h1>
+  <p class="lede">Field manuals you wear. Clothing that carries what you need to know when the signal drops, the crowd closes in and your phone is useless.</p>
+  <p class="stamp">CASE 01 · CROWDS · v{{ c.version }} · first drop {{ site.launch }}</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>How a garment works</h2>
+  <p class="mut">Every piece does two jobs in two places. The road sign is huge and has one line. The owner's manual sits in the glovebox.</p>
+  <div class="spec">
+    <div><span class="k">A</span><h3>Broadcast</h3><p>One line on the back, five to eight words, readable from three to five metres. It's for the stranger behind you.</p><p class="eg">GET TO FRESH AIR. GET TO HIGH GROUND.</p></div>
+    <div><span class="k">B</span><h3>Field manual</h3><p>The full steps on the sleeve or the other side, in small type, for you once you're clear.</p><p class="eg">Eyes: plain water, 10 to 15 minutes.</p></div>
+    <div><span class="k">C</span><h3>Stamp</h3><p>Version, source and a link to the full manual, so you can check where every line came from.</p><p class="eg">CASE 01 · TEAR GAS · v1.0 · src: CDC</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="case-01"><div class="wrap">
+  <h2>Case 01 · {{ c.title }}</h2>
+  <p class="mut">{{ c.scene }} Five situations, three garments. The full manual is free to read and print.</p>
+  <ul class="idx">
+  {% for id in c.ids %}{% set s = situations | situation(id) %}
+    <li><a href="{{ c.path }}#{{ s.id }}">
+      <span class="s">IN CASE OF <b>{{ s.phrase }}</b></span>
+      <span class="g">{% if s.garment %}{{ s.garment }}{% else %}Zine only{% endif %}</span>
+      <span class="bl">{{ s.broadcast }}</span>
+    </a></li>
+  {% endfor %}
+  </ul>
+  <p style="margin-top:22px"><a class="btn" href="{{ c.path }}">Read Case 01</a></p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>What we hold to</h2>
+  <div class="grid">
+    <div class="card"><h3>Sourced, not made up</h3><p>Every step comes from public guidance by agencies like the CDC and FEMA, rewritten to fit on fabric. The <a href="/sources/">sources page</a> lists all of them.</p></div>
+    <div class="card"><h3>Free to read</h3><p>The manuals are free online and printable as zines. The garment is how you carry it, and how you back the project.</p></div>
+    <div class="card"><h3>Corrected in public</h3><p>Guidance changes and mistakes happen. Every fix goes in the <a href="/corrections/">corrections log</a> and bumps the version on the stamp.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="shop"><div class="wrap shopbox">
+  <div>
+    <h2>Shop</h2>
+    {% if site.shopOpen %}
+    <p>Case 01 garments: hoodie, tee and tote.</p>
+    {% else %}
+    <p>Drop 01 opens {{ site.launch }}: a hoodie, a tee and a tote. Follow along on Instagram for the drop date.</p>
+    {% endif %}
+  </div>
+  {% if site.shopOpen %}<a class="btn" href="{{ site.shop }}">Go to the shop</a>{% else %}<a class="btn" href="{{ site.instagram }}">{{ site.handle }}</a>{% endif %}
+</div></section>

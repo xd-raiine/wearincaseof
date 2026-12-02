@@ -1,0 +1,44 @@
+---
+layout: base.njk
+title: Sources
+permalink: /sources/
+description: Where every line on an In Case Of garment comes from.
+---
+<section class="zhead"><div class="wrap">
+  <p class="stamp">SOURCES · CASE 01</p>
+  <h1>Where it comes from</h1>
+  <p class="lede">Every step is written in our own words from public guidance. Most of it comes from US federal agencies, whose publications are in the public domain.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>How we write a line</h2>
+  <div class="grid">
+    <div class="card"><h3>1 · Start from the source</h3><p>Only from public guidance by agencies like the CDC and FEMA, never from a forum or a hunch.</p></div>
+    <div class="card"><h3>2 · Cut it to fit</h3><p>A back print gets eight words at most. If a step can't be cut down without changing its meaning, it stays in the zine.</p></div>
+    <div class="card"><h3>3 · Get it checked</h3><p>A medic reviews every manual before it's printed. The stamp carries the version so updates are easy to spot.</p></div>
+  </div>
+</div></section>
+
+{% for c in cases %}
+<section class="band"><div class="wrap">
+  <h2>Case {{ c.n }} · {{ c.title }}</h2>
+  <table class="tbl">
+    <thead><tr><th>Situation</th><th>Source</th></tr></thead>
+    <tbody>
+    {% for id in c.ids %}{% set s = situations | situation(id) %}
+      <tr><td><a href="{{ c.path }}#{{ s.id }}">{{ s.title }}</a></td><td>{% for src in s.sources %}<a href="{{ src.url }}">{{ src.name }}</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div></section>
+{% endfor %}
+
+<section class="band"><div class="wrap">
+  <h2>Left out on purpose</h2>
+  <ul>
+    <li><b>Legal rights:</b> they differ by country, so they wait for regional editions.</li>
+    <li><b>CPR:</b> the guidelines get revised, and a shirt can't be updated.</li>
+    <li><b>Choking:</b> major health bodies disagree on the steps.</li>
+    <li><b>Tourniquets and wound packing:</b> they need training and kit.</li>
+  </ul>
+</div></section>

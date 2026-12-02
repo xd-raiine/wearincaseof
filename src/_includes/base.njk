@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if site.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ description or site.tagline }}">
+<meta name="theme-color" content="#111111">
+<link rel="preload" href="/fonts/plex-mono-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Crect x='6' y='13' width='20' height='6' fill='%23ff5a00'/%3E%3C/svg%3E">
+</head>
+<body class="{{ bodyClass }}">
+<a class="skip" href="#main">Skip to content</a>
+{% if site.draft and showDraft %}<p class="draft" role="note"><b>DRAFT</b> {{ site.reviewNote }}</p>{% endif %}
+<header class="top">
+  <a class="mark" href="/" aria-label="In Case Of, home">IN CASE OF <span aria-hidden="true"></span></a>
+  <nav aria-label="Main">
+    <a href="/01/"{% if page.url == "/01/" %} aria-current="page"{% endif %}>Case 01</a>
+    <a href="/sources/"{% if page.url == "/sources/" %} aria-current="page"{% endif %}>Sources</a>
+    <a href="/corrections/"{% if page.url == "/corrections/" %} aria-current="page"{% endif %}>Corrections</a>
+    <a class="shop" href="{% if site.shopOpen %}{{ site.shop }}{% else %}/#shop{% endif %}">Shop</a>
+  </nav>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="foot">
+  <p class="stamp">IN CASE OF · wearincaseof.ca · {{ site.handle }}</p>
+  <p>Not medical advice. Steps are written in our own words from public guidance by US federal agencies, and every page lists its sources. Take a first-aid course: it beats any shirt.</p>
+  <p><a href="/sources/">Sources</a> · <a href="/corrections/">Corrections</a> · <a href="{{ site.instagram }}">Instagram</a></p>
+</footer>
+</body>
+</html>
