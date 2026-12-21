@@ -7,7 +7,7 @@
   "shop": "https://shop.wearincaseof.ca",
   "shopOpen": false,
   "launch": "spring 2027",
-  "noindex": true,
-  "draft": true,
+  "noindex": false,
+  "draft": false,
   "reviewNote": "A medic has not signed off on this yet. Don't rely on it."
 }
